@@ -26,7 +26,7 @@
 - 🎥 I build apps and face challenges, sharing everything with the community
 - 🌐 Check out my <a href="https://gonzalo-lozg.me/" target="_blank">Portfolio</a>
 - 🌐 Selling manga and collectible figures <a href="https://www.instagram.com/neko.manga.cix/" target="_blank">NEKO MANGA CIX</a>
-- Anime Instagram to reach 100k downloads 📸 <a href="https://www.instagram.com/animequoteapp/" target="_blank">QuoteAnime</a>
+- Anime Instagram to reach 100k downloads 📸 <a href="https://animequote.app/" target="_blank">Anime Quotes</a>
 
 ---
 
@@ -70,7 +70,7 @@
 <table>
   <tr>
     <td>
-      <h3>Quote Anime | Frases Anime</h3>
+      <h3>Anime Quotes | Frases Anime</h3>
       <p>Discover and share inspiring quotes from your favorite anime. Browse by category, save your favorites, and receive daily quotes via notifications or your home screen widget.</p>
       <p>
         <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/>
@@ -86,7 +86,7 @@
         <a href="https://apps.apple.com/pe/app/quoteanime-frases-de-anime/id6762100338?l=en-GB" target="_blank">
           <img src="https://img.shields.io/badge/App_Store-0071E3?style=flat-square&logo=app-store&logoColor=white"/>
         </a>
-        <a href="https://quote-anime-web.vercel.app/" target="_blank">
+        <a href="https://animequote.app/" target="_blank">
           <img src="https://img.shields.io/badge/Landing [Click]-000000?style=flat-square&logo=vercel&logoColor=white"/> 
         </a>
       </p>
