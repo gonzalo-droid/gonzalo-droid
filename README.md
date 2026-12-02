@@ -8,7 +8,7 @@
     <a href="https://youtube.com/GonzaloDroid2050?sub_confirmation=1" target="_blank">📺 YouTube</a> &nbsp;|&nbsp;
     <a href="https://www.instagram.com/gonzalo.lozg/" target="_blank">📸 Instagram</a> &nbsp;|&nbsp;
     <a href="https://www.tiktok.com/@gonzalodroid" target="_blank">🎵 TikTok</a> &nbsp;|&nbsp;
-    <a href="https://nekodojo.app/" target="_blank">🌐 Portfolio</a>
+    <a href="https://nekodojo.app" target="_blank">🌐 Portfolio</a>
   </p>
 
   [![GitHub followers](https://img.shields.io/github/followers/gonzalo-droid?style=social)](https://github.com/gonzalo-droid)
