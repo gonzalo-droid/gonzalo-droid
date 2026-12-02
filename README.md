@@ -24,9 +24,9 @@
 - ☁️ AI is transforming the world — I love exploring its potential in mobile solutions
 - 🚀 Continuous learner, always exploring new tech applications
 - 🎥 I build apps and face challenges, sharing everything with the community
-- 🌐 Check out my <a href="https://gonzalo-lozg.me/" target="_blank">Portfolio</a>
+- 🌐 Check out my <a href="https://nekodojo.app" target="_blank">Portfolio</a>
 - 🌐 Selling manga and collectible figures <a href="https://www.instagram.com/neko.manga.cix/" target="_blank">NEKO MANGA CIX</a>
-- Anime Instagram to reach 100k downloads 📸 <a href="https://animequote.app/" target="_blank">Anime Quotes</a>
+- Anime Instagram to reach 100k downloads 📸 <a href="https://nekodojo.app/apps/animequote" target="_blank">Anime Quotes</a>
 
 ---
 
